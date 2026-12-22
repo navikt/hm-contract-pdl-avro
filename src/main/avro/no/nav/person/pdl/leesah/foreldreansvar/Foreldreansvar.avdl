@@ -1,0 +1,10 @@
+@namespace("no.nav.person.pdl.leesah.foreldreansvar")
+protocol ForeldreansvarV1 {
+  import idl "../common/RelatertBiPerson.avdl";
+
+  record Foreldreansvar {
+    string ansvar;
+    union { null, string } ansvarlig = null;
+    union { null, no.nav.person.pdl.leesah.common.RelatertBiPerson } ansvarligUtenIdentifikator = null;
+  }
+}

@@ -36,6 +36,7 @@ protocol IdenthendelseProto {
   import idl "v1/tilrettelagtkommunikasjon/TilrettelagtKommunikasjon.avdl";
   import idl "v1/vergemaalellerfremtidsfullmakt/VergemaalEllerFremtidsfullmakt.avdl";
   import idl "v1/rettslighandleevne/RettsligHandleevne.avdl";
+  import idl "v2/personident/NavPersonidentV2.avdl";
 
   enum Endringstype {
     OPPRETT,
@@ -91,6 +92,7 @@ protocol IdenthendelseProto {
     union { null, no.nav.person.identhendelse.v1.telefonnummer.Telefonnummer } telefonnummer = null;
     union { null, no.nav.person.identhendelse.v1.tilrettelagtkommunikasjon.TilrettelagtKommunikasjon } tilrettelagtKommunikasjon = null;
     union { null, no.nav.person.identhendelse.v1.vergemaalellerfremtidsfullmakt.VergemaalEllerFremtidsfullmakt } vergemaalellerfremtidsfullmakt = null;
-    union{null, no.nav.person.identhendelse.v1.rettslighandleevne.RettsligHandleevne} rettslighandleevne = null;
+    union { null, no.nav.person.identhendelse.v1.rettslighandleevne.RettsligHandleevne } rettslighandleevne = null;
+    union { null, no.nav.person.identhendelse.v2.personident.NavPersonidentV2 } navPersonidentV2 = null;
   }
 }

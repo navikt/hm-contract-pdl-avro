@@ -1,8 +1,10 @@
 @namespace("no.nav.person.pdl.leesah")
 protocol PersonhendelseProto {
   import idl "adressebeskyttelse/Adressebeskyttelse.avdl";
+  import idl "deltbosted/DeltBosted.avdl";
   import idl "doedfoedtbarn/DoedfoedtBarn.avdl";
   import idl "doedsfall/Doedsfall.avdl";
+  import idl "falskidentitet/FalskIdentitet.avdl";
   import idl "foedsel/Foedsel.avdl";
   import idl "foedselsdato/Foedselsdato.avdl";
   import idl "familierelasjon/Familierelasjon.avdl";
@@ -18,6 +20,7 @@ protocol PersonhendelseProto {
   import idl "telefonnummer/Telefonnummer.avdl";
   import idl "kontaktadresse/Kontaktadresse.avdl";
   import idl "bostedsadresse/Bostedsadresse.avdl";
+  import idl "foreldreansvar/Foreldreansvar.avdl";
 
   enum Endringstype {
     OPPRETTET,
@@ -38,8 +41,10 @@ protocol PersonhendelseProto {
     union { null, string } tidligereHendelseId = null; // Peker til tidligere hendelse ved korrigering og annullering.
 
     union { null, no.nav.person.pdl.leesah.adressebeskyttelse.Adressebeskyttelse } adressebeskyttelse = null;
+    union { null, no.nav.person.pdl.leesah.deltbosted.DeltBosted } deltBosted = null;
     union { null, no.nav.person.pdl.leesah.doedfoedtbarn.DoedfoedtBarn } doedfoedtBarn = null;
     union { null, no.nav.person.pdl.leesah.doedsfall.Doedsfall } doedsfall = null;
+    union { null, no.nav.person.pdl.leesah.falskidentitet.FalskIdentitet } falskIdentitet = null;
     union { null, no.nav.person.pdl.leesah.foedsel.Foedsel } foedsel = null;
     union { null, no.nav.person.pdl.leesah.foedselsdato.Foedselsdato } foedselsdato = null;
     union { null, no.nav.person.pdl.leesah.forelderbarnrelasjon.ForelderBarnRelasjon } forelderBarnRelasjon = null;
@@ -55,5 +60,6 @@ protocol PersonhendelseProto {
     union { null, no.nav.person.pdl.leesah.telefonnummer.Telefonnummer } telefonnummer = null;
     union { null, no.nav.person.pdl.leesah.kontaktadresse.Kontaktadresse } kontaktadresse = null;
     union { null, no.nav.person.pdl.leesah.bostedsadresse.Bostedsadresse } bostedsadresse = null;
+    union { null, no.nav.person.pdl.leesah.foreldreansvar.Foreldreansvar } foreldreansvar = null;
   }
 }

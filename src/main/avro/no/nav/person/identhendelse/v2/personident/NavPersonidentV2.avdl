@@ -1,0 +1,9 @@
+@namespace("no.nav.person.identhendelse.v2.personident")
+protocol NavPersonidentV2 {
+
+	record NavPersonidentV2 {
+		string identifikasjonsnummer;
+		date gyldigFraOgMed;
+		union { null, date } gyldigTilOgMed = null;
+	}
+}
